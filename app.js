@@ -53,6 +53,15 @@ function start() {
 // ///////////////////////////////////////////////////////////////////////////////////////////////
 
 
+const button = document.getElementById('startBtn');
+
+button.addEventListener('click', () => {
+    const today = new Date().toISOString().split('T')[0]; // YYYY-MM-DD
+    const clicks = JSON.parse(localStorage.getItem('clickData')) || {};
+    clicks[today] = (clicks[today] || 0) + 1; // فقط یک واحد اضافه شود
+    localStorage.setItem('clickData', JSON.stringify(clicks));
+});
+
 
 
 

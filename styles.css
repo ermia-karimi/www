@@ -131,6 +131,36 @@ body.rtl .hero-text {
 }
 
 
+.all11 {
+
+    display: grid;
+    place-items: center;
+    grid-template-columns: repeat(2, 0.1fr);
+    gap: 77vw;
+    background: #000000;
+    position: relative;
+    /* width: clamp(1vw, 90%, 100vw); */
+    height: clamp(1vh, 1px, 1000vh);
+    /* در صورت بهم خوردن ریسپانسیو کامند شود  */
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 1px 5px 15px rgba(0, 0, 0, 0.17);
+    /* font-family: sans-serif; */
+    /* font-family: v; */
+
+    margin-top: 60px;
+    margin-bottom: 60px;
+    margin-left: 10px;
+    margin-right: 10px;
+    padding-left: 8%;
+    padding-right: 5%;
+
+    /* overflow-x: hidden; */
+    /* overflow-y: auto; */
+
+}
+
+
 
 
 .t1 {
@@ -153,6 +183,7 @@ body.rtl .hero-text {
     color: #000000;
     background-color: #ffff;
     transition: background 0.3s ease-in-out;
+    /* box-shadow: 10px 10px 20px #a3b1c6, -10px -10px 20px #ffffff; */
     font-family: sans-serif;
     font-family: v;
 }
@@ -483,6 +514,20 @@ body.rtl .hero-text {
     font-family: v;
 }
 
+.a2 {
+    margin-top: -100px;
+    /* margin-bottom: 0px; */
+    margin-left: 100%;
+    margin-right: 0%;
+
+
+    text-decoration: none;
+    color: #ffff;
+    background-color: #ffff;
+    transition: background 0.3s ease-in-out;
+    font-family: sans-serif;
+    font-family: v;
+}
 
 .a11 {
     /* margin-top: -100px; */
@@ -498,6 +543,8 @@ body.rtl .hero-text {
     font-family: sans-serif;
     font-family: v;
 }
+
+
 
 #circle {
     display: flex;
@@ -618,6 +665,142 @@ body.rtl .hero-text {
     cursor: pointer;
 }
 
+.startBtn3 {
+    display: flex;
+    justify-content: center;
+    /* افقی وسط */
+    align-items: center;
+    margin-top: 100px;
+    margin-bottom: 100px;
+    /* margin-left: 47%;
+    margin-right: 50%; */
+    width: 80px;
+    height: 50px;
+    border-radius: 10%;
+    background: #ffffff;
+    font-size: 18px;
+    font-family: sans-serif;
+    font-family: v;
+    cursor: pointer;
+}
+
+.startBtn4 {
+    display: flex;
+    justify-content: center;
+    /* افقی وسط */
+    align-items: center;
+    margin-top: 100px;
+    margin-bottom: 100px;
+    /* margin-left: 47%;
+    margin-right: 50%; */
+    width: 80px;
+    height: 50px;
+    border-radius: 10%;
+    background: #ffffff;
+    font-size: 18px;
+    font-family: sans-serif;
+    font-family: v;
+    cursor: pointer;
+}
+
+.startBtn5 {
+    display: flex;
+    justify-content: center;
+    /* افقی وسط */
+    align-items: center;
+    margin-top: 100px;
+    margin-bottom: 100px;
+    /* margin-left: 47%;
+    margin-right: 50%; */
+    width: 80px;
+    height: 50px;
+    border-radius: 10%;
+    background: #ffffff;
+    font-size: 18px;
+    font-family: sans-serif;
+    font-family: v;
+    cursor: pointer;
+}
+
+.startBtn6 {
+    display: flex;
+    justify-content: center;
+    /* افقی وسط */
+    align-items: center;
+    margin-top: 100px;
+    margin-bottom: 100px;
+    /* margin-left: 47%;
+    margin-right: 50%; */
+    width: 80px;
+    height: 50px;
+    border-radius: 10%;
+    background: #ffffff;
+    font-size: 18px;
+    font-family: sans-serif;
+    font-family: v;
+    cursor: pointer;
+}
+
+
+.startBtn7 {
+    display: flex;
+    justify-content: center;
+    /* افقی وسط */
+    align-items: center;
+    margin-top: 100px;
+    margin-bottom: 100px;
+    /* margin-left: 47%;
+    margin-right: 50%; */
+    width: 80px;
+    height: 50px;
+    border-radius: 10%;
+    background: #ffffff;
+    font-size: 18px;
+    font-family: sans-serif;
+    font-family: v;
+    cursor: pointer;
+}
+
+
+.startBtn8 {
+    display: flex;
+    justify-content: center;
+    /* افقی وسط */
+    align-items: center;
+    margin-top: 100px;
+    margin-bottom: 100px;
+    /* margin-left: 47%;
+    margin-right: 50%; */
+    width: 80px;
+    height: 50px;
+    border-radius: 10%;
+    background: #ffffff;
+    font-size: 18px;
+    font-family: sans-serif;
+    font-family: v;
+    cursor: pointer;
+}
+
+
+.startBtn9 {
+    display: flex;
+    justify-content: center;
+    /* افقی وسط */
+    align-items: center;
+    margin-top: 100px;
+    margin-bottom: 100px;
+    /* margin-left: 47%;
+    margin-right: 50%; */
+    width: 80px;
+    height: 50px;
+    border-radius: 10%;
+    background: #ffffff;
+    font-size: 18px;
+    font-family: sans-serif;
+    font-family: v;
+    cursor: pointer;
+}
+
 
 
 .b {
@@ -652,7 +835,6 @@ body.rtl .hero-text {
     background: #000000;
     font-family: sans-serif;
     font-family: v;
-
 }
 
 .h33 {
@@ -661,4 +843,61 @@ body.rtl .hero-text {
     font-family: sans-serif;
     font-family: v;
 
+}
+
+#clickChart {
+    width: 80vw;
+    height: 80vh;
+}
+
+
+#clickChart1 {
+    width: 80vw;
+    height: 80vh;
+}
+
+
+#clickChart2 {
+    width: 80vw;
+    height: 80vh;
+}
+
+
+#clickChart3 {
+    width: 80vw;
+    height: 80vh;
+}
+
+
+#clickChart4 {
+    width: 80vw;
+    height: 80vh;
+}
+
+
+#clickChart5 {
+    width: 80vw;
+    height: 80vh;
+}
+
+
+#clickChart6 {
+    width: 80vw;
+    height: 80vh;
+}
+
+
+#clickChart7 {
+    width: 80vw;
+    height: 80vh;
+}
+
+#clickChart8 {
+    width: 80vw;
+    height: 80vh;
+}
+
+#clickChart9 {
+    width: 80vw;
+    height: 80vh;
 }

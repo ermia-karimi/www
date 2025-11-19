@@ -36,6 +36,15 @@ function start() {
     }, inhaleTime);
 }
 
+const button = document.getElementById('startBtn2');
+
+button.addEventListener('click', () => {
+    const today = new Date().toISOString().split('T')[0]; // YYYY-MM-DD
+    const clicks = JSON.parse(localStorage.getItem('clickData2')) || {};
+    clicks[today] = (clicks[today] || 0) + 1; // فقط یک واحد اضافه شود
+    localStorage.setItem('clickData2', JSON.stringify(clicks));
+});
+
 // document.addEventListener('DOMContentLoaded', () => {
 //     const savedLang = localStorage.getItem('lang') || 'en';
 //     loadLanguage(savedLang);

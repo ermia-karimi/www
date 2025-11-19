@@ -1,5 +1,5 @@
 const circle1 = document.getElementById('circle2');
-const startBtn1 = document.getElementById('startBtn2');
+const startBtn1 = document.getElementById('startBtn9');
 const statusText = document.getElementById('circle2');
 
 const inhaleTime = 2000; // ۲ ثانیه دم
@@ -43,6 +43,15 @@ function start() {
 
     runCycle();
 }
+
+const button = document.getElementById('startBtn9');
+
+button.addEventListener('click', () => {
+    const today = new Date().toISOString().split('T')[0]; // YYYY-MM-DD
+    const clicks = JSON.parse(localStorage.getItem('clickData9')) || {};
+    clicks[today] = (clicks[today] || 0) + 1; // فقط یک واحد اضافه شود
+    localStorage.setItem('clickData9', JSON.stringify(clicks));
+});
 
 
 // document.addEventListener('DOMContentLoaded', () => {

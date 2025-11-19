@@ -1,5 +1,5 @@
 const circle1 = document.getElementById('circle2');
-const startBtn1 = document.getElementById('startBtn2');
+const startBtn1 = document.getElementById('startBtn7');
 const statusText = document.getElementById('circle2');
 
 const inhaleTime = 4000; // دم = ۴ ثانیه
@@ -39,6 +39,14 @@ function start() {
         startBtn1.disabled = false;
     }, inhaleTime + holdTime + exhaleTime);
 }
+const button = document.getElementById('startBtn7');
+
+button.addEventListener('click', () => {
+    const today = new Date().toISOString().split('T')[0]; // YYYY-MM-DD
+    const clicks = JSON.parse(localStorage.getItem('clickData7')) || {};
+    clicks[today] = (clicks[today] || 0) + 1; // فقط یک واحد اضافه شود
+    localStorage.setItem('clickData7', JSON.stringify(clicks));
+});
 
 // document.addEventListener('DOMContentLoaded', () => {
 //     const savedLang = localStorage.getItem('lang') || 'en';

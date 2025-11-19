@@ -50,5 +50,11 @@
     "h.a49": " Wiederhole 3 Mal mit 30 Sekunden Pause dazwischen. Nicht übertreiben und nicht für Kinder oder Personen mit Bluthochdruck geeignet. ",
     "h.a50": " Wiederhole 3 bis 4 Minuten. Nicht empfohlen für Personen mit gesundheitlichen Problemen. Im Sitzen durchführen und nicht unter der Dusche oder beim Fahren. ",
     "h.b1": " zurück ",
-    "h.t1": " starten "
+    "h.t1": " starten ",
+    "notif_morning_title": "Guten Morgen, Kumpel! 🌞",
+    "notif_morning_body": "Früh aufgestanden? Vergiss dein Training nicht!",
+    "notif_noon_title": "Wow, schon Mittag! 😅",
+    "notif_noon_body": "Du wolltest doch trainieren, oder?",
+    "notif_evening_title": "Tolles Wetter heute!",
+    "notif_evening_body": "Perfekt zum Durchatmen. 🌤️"
 }

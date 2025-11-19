@@ -50,5 +50,11 @@
     "h.a49": " Repeat 3 times with 30 seconds of rest in between. Should not be overdone and is not suitable for children or individuals with high blood pressure. ",
     "h.a50": " Repeat for 3 to 4 minutes. Not recommended for individuals with underlying health conditions. Perform while sitting and avoid doing it in the shower or while driving. ",
     "h.b1": " back ",
-    "h.t1": " start "
+    "h.t1": " start ",
+    "notif_morning_title": "Morning, champ! 🌞",
+    "notif_morning_body": "Heard you woke up early — don’t skip your practice!",
+    "notif_noon_title": "Whoa, it’s already noon!",
+    "notif_noon_body": "You were about to work out, right?",
+    "notif_evening_title": "What a day!",
+    "notif_evening_body": "Feels great to breathe fresh air. 🌤️"
 }

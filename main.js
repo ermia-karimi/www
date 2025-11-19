@@ -41,6 +41,11 @@ document.addEventListener('DOMContentLoaded', () => {
     loadLanguage(savedLang);
 });
 
+function toggleLang() {
+    const lang = localStorage.getItem('lang') === 'fa' ? 'en' : 'fa';
+    setLanguage(lang);
+}
+
 
 
 

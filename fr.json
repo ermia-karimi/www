@@ -50,5 +50,11 @@
     "h.a49": " Répétez 3 fois avec 30 secondes de repos entre chaque. Ne pas en faire trop et déconseillé aux enfants ou aux personnes souffrant d’hypertension. ",
     "h.a50": " Répétez pendant 3 à 4 minutes. Non recommandé pour les personnes ayant des problèmes de santé. Pratiquez assis et évitez de le faire sous la douche ou en conduisant. ",
     "h.b1": " retour ",
-    "h.t1": " démarrer "
+    "h.t1": " démarrer ",
+    "notif_morning_title": "Salut mon pote, bon matin ! 🌞",
+    "notif_morning_body": "T’es levé tôt ? Oublie pas ton entraînement !",
+    "notif_noon_title": "Déjà midi ?! 😅",
+    "notif_noon_body": "Tu devais t’entraîner, non ?",
+    "notif_evening_title": "Quel temps magnifique !",
+    "notif_evening_body": "Parfait pour respirer un bon coup. 🌤️"
 }
