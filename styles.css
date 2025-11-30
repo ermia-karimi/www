@@ -13,12 +13,13 @@ body {
     justify-content: center;
     align-items: center; */
 
-    /* width: clamp(1vw, 99%, 99vw);
-    height: clamp(1vh, 99%, 1000vh); */
-    /* width: 1450px;
-    height: 99%; */
-    background: #000000;
+    background-image: url("15.JPG");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
     font-family: sans-serif;
+    font-weight: 500;
     overflow-x: hidden;
     overflow-y: auto;
     /* font-family: v; */
@@ -80,21 +81,20 @@ body.rtl .hero-text {
     place-items: center;
     grid-template-columns: repeat(1, 1fr);
     gap: 1px;
-    background: #000000;
+    /* background: #000000; */
     position: relative;
     /* width: 90%; */
     /* height: 20px; */
     padding: 25px;
     border-radius: 10px;
-    box-shadow: 1px 5px 15px rgba(0, 0, 0, 0.17);
-    /* font-family: sans-serif; */
-    /* font-family: v; */
     margin-top: 60px;
     margin-bottom: 100px;
     padding-left: 8%;
     padding-right: 5%;
-    /* margin-left: 2%;
-    margin-right: 5%; */
+
+
+
+
     overflow-x: hidden;
     overflow-y: auto;
 
@@ -109,14 +109,14 @@ body.rtl .hero-text {
     place-items: center;
     grid-template-columns: repeat(1, 1fr);
     gap: 1px;
-    background: #000000;
+    /* background: #000000; */
     position: relative;
     /* width: clamp(1vw, 90%, 100vw); */
     height: clamp(1vh, 350px, 1000vh);
     /* در صورت بهم خوردن ریسپانسیو کامند شود  */
     padding: 25px;
     border-radius: 10px;
-    box-shadow: 1px 5px 15px rgba(0, 0, 0, 0.17);
+    /* box-shadow: 1px 5px 15px rgba(0, 0, 0, 0.17); */
     /* font-family: sans-serif; */
     /* font-family: v; */
     margin-top: 60px;
@@ -137,14 +137,14 @@ body.rtl .hero-text {
     place-items: center;
     grid-template-columns: repeat(2, 0.1fr);
     gap: 77vw;
-    background: #000000;
+    /* background: #000000; */
     position: relative;
     /* width: clamp(1vw, 90%, 100vw); */
-    height: clamp(1vh, 1px, 1000vh);
+    height: clamp(1vh, 10px, 1000vh);
     /* در صورت بهم خوردن ریسپانسیو کامند شود  */
     padding: 25px;
     border-radius: 10px;
-    box-shadow: 1px 5px 15px rgba(0, 0, 0, 0.17);
+    /* box-shadow: 1px 5px 15px rgba(0, 0, 0, 0.17); */
     /* font-family: sans-serif; */
     /* font-family: v; */
 
@@ -155,6 +155,46 @@ body.rtl .hero-text {
     padding-left: 8%;
     padding-right: 5%;
 
+
+    /* overflow-x: hidden; */
+    /* overflow-y: auto; */
+
+}
+
+
+
+
+
+.all22 {
+
+    display: grid;
+    place-items: center;
+    grid-template-columns: repeat(1, 1fr);
+    gap: 1px;
+    /* background: #000000; */
+    position: relative;
+    /* width: clamp(1vw, 90%, 100vw); */
+    height: clamp(1vh, 600px, 1000vh);
+    /* در صورت بهم خوردن ریسپانسیو کامند شود  */
+    padding: 25px;
+    border-radius: 10px;
+    /* box-shadow: 1px 5px 15px rgba(0, 0, 0, 0.17); */
+    /* font-family: sans-serif; */
+    /* font-family: v; */
+
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.1.5);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    color: #fff;
+
+    margin-top: 60px;
+    margin-bottom: 60px;
+    margin-left: 10px;
+    margin-right: 10px;
+    /* padding-left: 8%; */
+    /* padding-right: 5%; */
     /* overflow-x: hidden; */
     /* overflow-y: auto; */
 
@@ -166,24 +206,30 @@ body.rtl .hero-text {
 .t1 {
     display: flex;
     justify-content: left;
-    background: #ffff;
+    /* background: #ffff; */
     position: relative;
     width: 75%;
     /* height: clamp(1vh, 40px, 1000vh); */
     padding: 25px;
     border-radius: 10px;
     box-shadow: 1px 5px 15px rgba(0, 0, 0, 0.17);
-    /* font-family: sans-serif; */
+
     margin-top: 60px;
-    margin-bottom: 60px;
+    margin-bottom: 140px;
     margin-left: 3%;
     margin-right: 3%;
 
     text-decoration: none;
     color: #000000;
-    background-color: #ffff;
+
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.1.5);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    color: #fff;
+
     transition: background 0.3s ease-in-out;
-    /* box-shadow: 10px 10px 20px #a3b1c6, -10px -10px 20px #ffffff; */
     font-family: sans-serif;
     font-family: v;
 }
@@ -198,19 +244,24 @@ body.rtl .hero-text {
     grid-template-columns: repeat(1, 1fr);
     gap: 1px;
 
-    background: #000000;
+    /* background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    color: #fff; */
+
     position: relative;
     /* width: 90%; */
     /* height: clamp(1vh, 40px, 1000vh); */
     padding: 25px;
     border-radius: 10px;
     box-shadow: 1px 5px 15px rgba(0, 0, 0, 0.17);
-    /* font-family: "V.ttf"; */
+
     font-family: v;
     margin-top: 60px;
     margin-bottom: 60px;
-    /* margin-left: 3%; */
-    /* margin-right: 5%; */
+
 }
 
 
@@ -231,7 +282,14 @@ body.rtl .hero-text {
     width: 90%;
     height: 50px;
     border-radius: 10px;
-    background: #ffffff;
+
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.1.5);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    color: #fff;
+
     font-size: 18px;
     font-family: sans-serif;
     font-family: v;
@@ -253,7 +311,14 @@ body.rtl .hero-text {
     width: 250px;
     height: 50px;
     border-radius: 10px;
-    background: #ffffff;
+
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.1.5);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    color: #fff;
+
     font-size: 18px;
     font-family: sans-serif;
     font-family: v;
@@ -273,7 +338,7 @@ body.rtl .hero-text {
 .t2 {
     display: flex;
     justify-content: left;
-    background: #ffff;
+    /* background: #ffff; */
     position: relative;
     width: 75%;
     /* height: clamp(1vh, 40px, 1000vh); */
@@ -282,14 +347,21 @@ body.rtl .hero-text {
     box-shadow: 1px 5px 15px rgba(0, 0, 0, 0.17);
     /* font-family: sans-serif; */
     margin-top: 60px;
-    margin-bottom: 60px;
+    margin-bottom: 140px;
     margin-left: 3%;
     margin-right: 3%;
 
 
     text-decoration: none;
     color: #000000;
-    background-color: #ffff;
+
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.1.5);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    color: #fff;
+
     transition: background 0.3s ease-in-out;
     font-family: sans-serif;
     font-family: v;
@@ -299,7 +371,7 @@ body.rtl .hero-text {
 .t3 {
     display: flex;
     justify-content: left;
-    background: #ffff;
+    /* background: #ffff; */
     position: relative;
     width: 75%;
     /* height: clamp(1vh, 40px, 1000vh); */
@@ -308,14 +380,21 @@ body.rtl .hero-text {
     box-shadow: 1px 5px 15px rgba(0, 0, 0, 0.17);
     /* font-family: sans-serif; */
     margin-top: 60px;
-    margin-bottom: 60px;
+    margin-bottom: 140px;
     margin-left: 3%;
     margin-right: 3%;
 
 
     text-decoration: none;
     color: #000000;
-    background-color: #ffff;
+
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.1.5);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    color: #fff;
+
     transition: background 0.3s ease-in-out;
     font-family: sans-serif;
     font-family: v;
@@ -334,14 +413,21 @@ body.rtl .hero-text {
     box-shadow: 1px 5px 15px rgba(0, 0, 0, 0.17);
     /* font-family: sans-serif; */
     margin-top: 60px;
-    margin-bottom: 60px;
+    margin-bottom: 140px;
     margin-left: 3%;
     margin-right: 3%;
 
 
     text-decoration: none;
     color: #000000;
-    background-color: #ffff;
+
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.1.5);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    color: #fff;
+
     transition: background 0.3s ease-in-out;
     font-family: sans-serif;
     font-family: v;
@@ -359,14 +445,21 @@ body.rtl .hero-text {
     box-shadow: 1px 5px 15px rgba(0, 0, 0, 0.17);
     /* font-family: sans-serif; */
     margin-top: 60px;
-    margin-bottom: 60px;
+    margin-bottom: 140px;
     margin-left: 3%;
     margin-right: 3%;
 
 
     text-decoration: none;
     color: #000000;
-    background-color: #ffff;
+
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.1.5);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    color: #fff;
+
     transition: background 0.3s ease-in-out;
     font-family: sans-serif;
     font-family: v;
@@ -384,14 +477,21 @@ body.rtl .hero-text {
     box-shadow: 1px 5px 15px rgba(0, 0, 0, 0.17);
     /* font-family: sans-serif; */
     margin-top: 60px;
-    margin-bottom: 60px;
+    margin-bottom: 140px;
     margin-left: 3%;
     margin-right: 3%;
 
 
     text-decoration: none;
     color: #000000;
-    background-color: #ffff;
+
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.1.5);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    color: #fff;
+
     transition: background 0.3s ease-in-out;
     font-family: sans-serif;
     font-family: v;
@@ -409,14 +509,21 @@ body.rtl .hero-text {
     box-shadow: 1px 5px 15px rgba(0, 0, 0, 0.17);
     /* font-family: sans-serif; */
     margin-top: 60px;
-    margin-bottom: 60px;
+    margin-bottom: 140px;
     margin-left: 3%;
     margin-right: 3%;
 
 
     text-decoration: none;
     color: #000000;
-    background-color: #ffff;
+
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.1.5);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    color: #fff;
+
     transition: background 0.3s ease-in-out;
     font-family: sans-serif;
     font-family: v;
@@ -435,14 +542,21 @@ body.rtl .hero-text {
     box-shadow: 1px 5px 15px rgba(0, 0, 0, 0.17);
     /* font-family: sans-serif; */
     margin-top: 60px;
-    margin-bottom: 60px;
+    margin-bottom: 140px;
     margin-left: 3%;
     margin-right: 3%;
 
 
     text-decoration: none;
     color: #000000;
-    background-color: #ffff;
+
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.1.5);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    color: #fff;
+
     transition: background 0.3s ease-in-out;
     font-family: sans-serif;
     font-family: v;
@@ -461,14 +575,21 @@ body.rtl .hero-text {
     box-shadow: 1px 5px 15px rgba(0, 0, 0, 0.17);
     /* font-family: sans-serif; */
     margin-top: 60px;
-    margin-bottom: 60px;
+    margin-bottom: 140px;
     margin-left: 3%;
     margin-right: 3%;
 
 
     text-decoration: none;
     color: #000000;
-    background-color: #ffff;
+
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.1.5);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    color: #fff;
+
     transition: background 0.3s ease-in-out;
     font-family: sans-serif;
     font-family: v;
@@ -493,7 +614,14 @@ body.rtl .hero-text {
 
     text-decoration: none;
     color: #000000;
-    background-color: #ffff;
+
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.1.5);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    color: #fff;
+
     transition: background 0.3s ease-in-out;
     font-family: sans-serif;
     font-family: v;
@@ -559,7 +687,14 @@ body.rtl .hero-text {
     margin-right: 50%; */
     width: 100px;
     height: 100px;
-    background: #ffffff;
+
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.1.5);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    color: #fff;
+
     border-radius: 50%;
     transform: scale(1);
     /* transition: transform 5s ease; */
@@ -579,7 +714,14 @@ body.rtl .hero-text {
     margin-right: 50%; */
     width: 100px;
     height: 100px;
-    background: #ffffff;
+
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.1.5);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    color: #fff;
+
     border-radius: 50%;
     transform: scale(1);
     /* transition: transform 5s ease; */
@@ -598,7 +740,14 @@ body.rtl .hero-text {
     margin-right: 50%; */
     width: 100px;
     height: 100px;
-    background: #ffffff;
+
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.1.5);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    color: #fff;
+
     border-radius: 50%;
     transform: scale(1);
     /* transition: transform 5s ease; */
@@ -620,7 +769,14 @@ body.rtl .hero-text {
     width: 80px;
     height: 50px;
     border-radius: 10%;
-    background: #ffffff;
+
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.1.5);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    color: #fff;
+
     font-size: 18px;
     font-family: sans-serif;
     font-family: v;
@@ -639,7 +795,14 @@ body.rtl .hero-text {
     width: 80px;
     height: 50px;
     border-radius: 10%;
-    background: #ffffff;
+
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.1.5);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    color: #fff;
+
     font-size: 18px;
     font-family: sans-serif;
     font-family: v;
@@ -658,7 +821,14 @@ body.rtl .hero-text {
     width: 80px;
     height: 50px;
     border-radius: 10%;
-    background: #ffffff;
+
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.1.5);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    color: #fff;
+
     font-size: 18px;
     font-family: sans-serif;
     font-family: v;
@@ -677,7 +847,14 @@ body.rtl .hero-text {
     width: 80px;
     height: 50px;
     border-radius: 10%;
-    background: #ffffff;
+
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.1.5);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    color: #fff;
+
     font-size: 18px;
     font-family: sans-serif;
     font-family: v;
@@ -696,7 +873,14 @@ body.rtl .hero-text {
     width: 80px;
     height: 50px;
     border-radius: 10%;
-    background: #ffffff;
+
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.1.5);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    color: #fff;
+
     font-size: 18px;
     font-family: sans-serif;
     font-family: v;
@@ -715,7 +899,14 @@ body.rtl .hero-text {
     width: 80px;
     height: 50px;
     border-radius: 10%;
-    background: #ffffff;
+
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.1.5);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    color: #fff;
+
     font-size: 18px;
     font-family: sans-serif;
     font-family: v;
@@ -734,7 +925,14 @@ body.rtl .hero-text {
     width: 80px;
     height: 50px;
     border-radius: 10%;
-    background: #ffffff;
+
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.1.5);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    color: #fff;
+
     font-size: 18px;
     font-family: sans-serif;
     font-family: v;
@@ -754,7 +952,14 @@ body.rtl .hero-text {
     width: 80px;
     height: 50px;
     border-radius: 10%;
-    background: #ffffff;
+
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.1.5);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    color: #fff;
+
     font-size: 18px;
     font-family: sans-serif;
     font-family: v;
@@ -774,7 +979,14 @@ body.rtl .hero-text {
     width: 80px;
     height: 50px;
     border-radius: 10%;
-    background: #ffffff;
+
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.1.5);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    color: #fff;
+
     font-size: 18px;
     font-family: sans-serif;
     font-family: v;
@@ -794,7 +1006,14 @@ body.rtl .hero-text {
     width: 80px;
     height: 50px;
     border-radius: 10%;
-    background: #ffffff;
+
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.1.5);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    color: #fff;
+
     font-size: 18px;
     font-family: sans-serif;
     font-family: v;
@@ -808,13 +1027,13 @@ body.rtl .hero-text {
     justify-content: center;
     /* افقی وسط */
     align-items: center;
-    background: #000000;
+    /* background: #000000; */
     position: relative;
     /* width: 90%; */
     /* height: clamp(1vh, 40px, 1000vh); */
     padding: 25px;
     border-radius: 10px;
-    box-shadow: 1px 5px 15px rgba(0, 0, 0, 0.17);
+    /* box-shadow: 1px 5px 15px rgba(0, 0, 0, 0.17); */
     /* font-family: "V.ttf"; */
     font-family: v;
     margin-top: 60px;
@@ -832,7 +1051,7 @@ body.rtl .hero-text {
 .m1 {
 
     display: flex;
-    background: #000000;
+    /* background: #000000; */
     font-family: sans-serif;
     font-family: v;
 }
